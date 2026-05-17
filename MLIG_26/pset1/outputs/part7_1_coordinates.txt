@@ -1,0 +1,7 @@
+P in world coords: [1. 2. 3.]
+
+Part 1: Camera at (0, 0, -5), no rotation
+P in camera coords: [1. 2. 8.]
+
+Part 2: Camera rotated 45 degrees around Y-axis
+P in camera coords: [-4.9497476  2.         6.363961 ]

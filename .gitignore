@@ -1,0 +1,5 @@
+.venv
+*.zip
+*.tif
+MLIG_26/pset-5/part1/data/part1/photo_train_images.npy
+MLIG_26/pset3/data/p5_3D_reconstruction/arc_de_triomphe/model.obj

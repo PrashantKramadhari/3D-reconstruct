@@ -1,0 +1,21 @@
+# Minimal NeRF Dependencies - Only add what's missing
+# Core ML - use what's already installed in py+llm environment
+torch
+torchvision
+torchmetrics
+
+# NeRF-specific packages that might be missing
+torch-fidelity
+torchinfo
+lpips
+
+# Configuration management
+hydra-core
+omegaconf
+
+# Computer vision - use existing versions
+opencv-python
+imageio
+
+# Monitoring
+tensorboard
